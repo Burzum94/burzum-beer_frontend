@@ -39,20 +39,30 @@ El desarrollo del frontend satisface los estándares de ingeniería de software 
 
 ## 🧩 Fases de Desarrollo del Proyecto
 
-El desarrollo del frontend se ejecutó en **3 fases secuenciales de ingeniería web**:
+El desarrollo del frontend de BURZUM BEER se ejecutó en **4 Fases Sistemáticas de Ingeniería**:
 
 ```mermaid
-timeline
-    title 🚀 Cronología de Construcción de BURZUM BEER Frontend
-    section Fase 1 : Maquetación HTML5
-        Estructura Semántica : Header, Hero, Catálogo, Reservas, Footer
-        Accesibilidad y Formularios : Form de reserva con inputs validados
-    section Fase 2 : Estilizado CSS3
-        Sistema de Diseño : Variables CSS, paleta temática, tipografías
-        Layout Responsive : Flexbox para tarjetas, CSS Grid para el catálogo
-    section Fase 3 : Lógica JS (ES6+)
-        Filtro de Catálogo : Categorización Cervezas vs Comida
-        Comanda Interactiva : Carrito dinámico, subtotales y modal de reserva
+flowchart LR
+    classDef phase fill:#2b1055,stroke:#9d4edd,stroke-width:2px,color:#fff;
+    classDef step fill:#1e1e2e,stroke:#45475a,stroke-width:1px,color:#cdd6f4;
+
+    subgraph F1["Fase 1: Arquitectura & HTML5"]
+        A1["Estructura Semántica"]:::step --> A2["Maquetación de Secciones"]:::step
+    end
+
+    subgraph F2["Fase 2: Layout & CSS3"]
+        B1["Variables :root"]:::step --> B2["Flexbox & CSS Grid"]:::step
+    end
+
+    subgraph F3["Fase 3: Lógica & JS ES6+"]
+        C1["DOM & Event Listeners"]:::step --> C2["Estado Reactivo del Carrito"]:::step
+    end
+
+    subgraph F4["Fase 4: QA & Responsive"]
+        D1["Pruebas Multi-Dispositivo"]:::step --> D2["Optimizaciones UX/UI"]:::step
+    end
+
+    F1:::phase --> F2:::phase --> F3:::phase --> F4:::phase
 ```
 
 ### 🔨 Detalle de las Fases:
