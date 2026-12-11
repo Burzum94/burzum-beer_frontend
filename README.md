@@ -7,7 +7,7 @@
 
 ## 🍺 Acerca del Proyecto
 
-**BURZUM BEER Frontend** es la interfaz gráfica de usuario (GUI) diseñada para la presencia digital y atención al cliente del GastroPub temático inspirado en la aviación aeronáutica vintage (aviones emblemáticos como el *Spitfire*, *B-17 Heavy Stout*, *P-51 Mustang*) combinada con la cultura del **Rock & Metal**.
+**BURZUM BEER Frontend** es la interfaz gráfica de usuario (GUI) diseñada para la presencia digital y atención al cliente de BURZUM BEER, un GastroPub temático inspirado en la aviación aeronáutica vintage (aviones emblemáticos como el *Spitfire*, *B-17 Heavy Stout*, *P-51 Mustang*) combinada con la cultura del **Rock & Metal**.
 
 Esta aplicación web actúa como la cara pública del establecimiento, permitiendo a los clientes explorar la historia de la cervecería, filtrar la carta de bebidas y platillos temáticos, calcular su consumo mediante una **comanda digital interactiva** y realizar **reservas de mesa en línea**.
 
